@@ -16,6 +16,9 @@
 			"onFail": "download"
 		}
 	},
+	"bin": {
+		"github-activity": "dist/index.js"
+	},
 	"type": "module",
 	"devDependencies": {
 		"@biomejs/biome": "2.5.1",
@@ -23,6 +26,7 @@
 		"typescript": "^6.0.3"
 	},
 	"dependencies": {
+		"github-activity": "link:",
 		"zod": "^4.4.3"
 	}
 }
